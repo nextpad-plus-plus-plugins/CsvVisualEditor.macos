@@ -32,7 +32,7 @@ target_link_libraries(csv_core PUBLIC "-framework CoreFoundation")
 set_target_properties(csv_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 # ── Plugin ───────────────────────────────────────────────────────────────────
-add_library(CsvVisualEditor MODULE
+add_library(CsvVisualEditor SHARED
     src/plugin/CsvVisualEditorPlugin.mm
     src/plugin/CsvGridPanel.mm
     src/plugin/CsvDialogs.mm
